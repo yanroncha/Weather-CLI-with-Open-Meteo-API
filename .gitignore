@@ -4,3 +4,6 @@ notes.json
 # Python キャッシュ
 __pycache__/
 *.py[cod]
+
+# Claude Code のローカル設定
+.claude/settings.local.json
