@@ -1,0 +1,6 @@
+# 保存される天気メモ（ローカルデータ）
+notes.json
+
+# Python キャッシュ
+__pycache__/
+*.py[cod]
